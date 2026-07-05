@@ -127,9 +127,8 @@ Training & Validation Accuracy/Loss
 
 The trained model successfully predicts the flower category for unseen images.
 
-«Replace the image path below with your prediction image.»
+<img width="387" height="400" alt="Screenshot 2026-07-05 180523" src="https://github.com/user-attachments/assets/869b0069-23fd-44d4-9056-5470d519510c" />
 
-![Sample Predictions](docs/sample_predictions.png)
 
 
 ---
