@@ -114,6 +114,10 @@ Phase 2 – Fine-Tuning
 The following graphs show the learning performance of the model during training.
 
 Training & Validation Accuracy/Loss
+<img width="791" height="297" alt="Screenshot 2026-07-05 180123" src="https://github.com/user-attachments/assets/b550ee1d-af29-4fe8-84ab-326fe87a5801" />
+
+<img width="783" height="301" alt="Screenshot 2026-07-05 180154" src="https://github.com/user-attachments/assets/e55a945e-3123-4391-b33e-1b9db651107a" />
+
 
 
 
